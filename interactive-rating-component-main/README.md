@@ -1,22 +1,31 @@
 # Componente de calificación interactiva
 
-Proyecto responsive basado en el reto [Interactive rating component de Frontend Mentor](https://www.frontendmentor.io/challenges/interactive-rating-component-koxpeBUmI). Permite elegir una calificación del 1 al 5 y muestra una pantalla de agradecimiento al enviarla.
+Implementación responsive del reto [Interactive rating component de Frontend Mentor](https://www.frontendmentor.io/challenges/interactive-rating-component-koxpeBUmI). La página permite seleccionar una puntuación del 1 al 5 y, al enviarla, reemplaza el formulario por una pantalla de agradecimiento que muestra la opción elegida.
+
+El objetivo del proyecto es practicar la construcción de una interfaz de frontend a partir de un diseño de referencia: estructura semántica, estilos adaptables y una interacción sencilla en el navegador.
 
 ![Vista previa del reto](./preview.jpg)
 
-## Funcionalidad
+## Funcionalidades
 
 - Diseño adaptable a distintos tamaños de pantalla.
-- Estados hover y de foco para los elementos interactivos.
-- Selección obligatoria de una calificación del 1 al 5.
-- Pantalla de agradecimiento que muestra la calificación seleccionada.
+- Estados de interacción y foco para los controles.
+- Selección obligatoria de una calificación entre 1 y 5.
+- Pantalla de agradecimiento con la calificación seleccionada.
 
 ## Tecnologías
 
-- HTML semántico
-- Tailwind CSS v4
-- JavaScript
-- Fuente Overpass
+- **HTML5:** estructura semántica del formulario, las opciones de puntuación y el estado de agradecimiento.
+- **Tailwind CSS v4:** estilos de la interfaz y diseño responsive, compilados con Tailwind CLI.
+- **JavaScript (Vanilla):** gestión del envío del formulario y cambio entre estados, sin frameworks.
+- **Google Fonts — Overpass:** tipografía del diseño.
+- **npm:** instalación de Tailwind CSS y ejecución de los comandos de desarrollo y compilación.
+
+## Reto principal: comportamiento con JavaScript
+
+La parte que más me costó fue controlar el comportamiento de la interfaz después de que la persona elige una puntuación. El script escucha el evento `submit` del formulario y evita que el navegador recargue la página. Después obtiene el valor seleccionado con `FormData`; si no hay una puntuación, no continúa. Cuando sí la hay, la muestra en la pantalla de agradecimiento, oculta el formulario y presenta el nuevo estado.
+
+Las opciones son botones de radio nativos y el formulario requiere seleccionar una antes de enviarse. Así, la validación básica también funciona con el comportamiento propio del navegador, mientras que JavaScript se encarga de actualizar la interfaz.
 
 ## Ejecutar el proyecto
 
