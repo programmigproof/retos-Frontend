@@ -24,11 +24,11 @@ Instala las dependencias desde la carpeta raíz:
 
 `npm install`
 
-Para generar la hoja de estilos:
+Para generar y minificar la hoja de estilos:
 
 `npm run build`
 
-El comando compila `src/input.css` y genera `src/output.css`, que está enlazado desde `index.html`.
+El comando compila `src/input.css` y genera `build.css`, que está enlazado desde `index.html`.
 
 Mientras editas los estilos, puedes mantener Tailwind observando los cambios:
 
@@ -39,7 +39,7 @@ Este comando solo compila CSS y queda activo observando cambios; para ver la pá
 ## Enlaces
 
 - Reto: [Frontend Mentor](https://www.frontendmentor.io/challenges/interactive-rating-component-koxpeBUmI)
-- Sitio publicado: pendiente del primer despliegue en Netlify.
+- Sitio publicado: pendiente de conectar el repositorio a Netlify.
 
 ## Autor
 
