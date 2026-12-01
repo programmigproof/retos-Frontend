@@ -1,131 +1,108 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Interactive rating component</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Interactive rating component</title>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-          href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700&display=swap"
-          rel="stylesheet"
-  />
-
-  <link href="./src/output.css" rel="stylesheet" />
-</head>
-
-<body class="flex min-h-screen flex-col">
-<main class="flex flex-1 items-center justify-center bg-grey-950 p-4">
-  <form
-          id="rating-form"
-          class="rating-card"
-          aria-labelledby="rating-title"
-  >
-    <div
-            class="flex h-10 w-10 items-center justify-center rounded-full bg-grey-700 text-orange-500"
-            aria-hidden="true"
-    >
-      <img src="./images/icon-star.svg" alt="" class="h-4 w-4" />
-    </div>
-
-    <h1 id="rating-title" class="mt-5 text-2xl font-bold leading-tight">
-      How did we do?
-    </h1>
-
-    <p class="mt-2 text-[15px] leading-[1.5] text-grey-500">
-      Please let us know how we did with your support request. All feedback
-      is appreciated to help us improve our offering!
-    </p>
-
-    <fieldset class="mt-6 flex items-center justify-between gap-2">
-      <legend class="sr-only">Choose a rating from 1 to 5</legend>
-      <label class="cursor-pointer">
-        <input
-                type="radio"
-                name="rating"
-                value="1"
-                required
-                class="peer sr-only"
-        />
-        <span class="rating-option">1</span>
-      </label>
-
-      <label class="cursor-pointer">
-        <input
-                type="radio"
-                name="rating"
-                value="2"
-                class="peer sr-only"
-        />
-        <span class="rating-option">2</span>
-      </label>
-
-      <label class="cursor-pointer">
-        <input
-                type="radio"
-                name="rating"
-                value="3"
-                class="peer sr-only"
-        />
-        <span class="rating-option">3</span>
-      </label>
-
-      <label class="cursor-pointer">
-        <input
-                type="radio"
-                name="rating"
-                value="4"
-                class="peer sr-only"
-        />
-        <span class="rating-option">4</span>
-      </label>
-
-      <label class="cursor-pointer">
-        <input
-                type="radio"
-                name="rating"
-                value="5"
-                class="peer sr-only"
-        />
-        <span class="rating-option">5</span>
-      </label>
-    </fieldset>
-
-    <button type="submit" class="submit-button">
-      SUBMIT
-    </button>
-  </form>
-
-  <section
-          id="thank-you-state"
-          class="rating-card hidden text-center"
-          aria-labelledby="thank-you-title"
-          hidden
-  >
-    <img
-            src="./images/illustration-thank-you.svg"
-            alt="Thank you illustration"
-            class="mx-auto mt-2"
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700&display=swap"
+      rel="stylesheet"
     />
-    <p class="mx-auto mt-6 inline-block rounded-full bg-grey-700 px-4 py-1 text-sm text-orange-500">
-      You selected <span id="selected-rating">-</span> out of 5
-    </p>
-    <h2 id="thank-you-title" class="mt-6 text-2xl font-bold">Thank you!</h2>
-    <p class="mt-3 text-[15px] leading-[1.5] text-grey-500">
-      We appreciate you taking the time to give a rating. If you ever need more support,
-      don't hesitate to get in touch!
-    </p>
-  </section>
-</main>
-<footer class="bg-grey-950 px-4 pb-4 text-center text-xs text-grey-500">
-  Reto de
-  <a
-          href="https://www.frontendmentor.io"
-          class="underline hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
-  >Frontend Mentor</a>
-  realizado por programmingproof
-</footer>
-<script src="./src/comportamiento.js"></script>
-</body>
+
+    <link href="./src/output.css" rel="stylesheet" />
+  </head>
+
+  <body class="flex min-h-screen flex-col">
+    <main class="flex flex-1 items-center justify-center bg-grey-950 p-4">
+      <form id="rating-form" class="rating-card" aria-labelledby="rating-title">
+        <div
+          class="flex h-10 w-10 items-center justify-center rounded-full bg-grey-700 text-orange-500"
+          aria-hidden="true"
+        >
+          <img src="./images/icon-star.svg" alt="" class="h-4 w-4" />
+        </div>
+
+        <h1 id="rating-title" class="mt-5 text-2xl font-bold leading-tight">
+          How did we do?
+        </h1>
+
+        <p class="mt-2 text-[15px] leading-[1.5] text-grey-500">
+          Please let us know how we did with your support request. All feedback
+          is appreciated to help us improve our offering!
+        </p>
+
+        <fieldset class="mt-6 flex items-center justify-between gap-2">
+          <legend class="sr-only">Choose a rating from 1 to 5</legend>
+          <label class="cursor-pointer">
+            <input
+              type="radio"
+              name="rating"
+              value="1"
+              required
+              class="peer sr-only"
+            />
+            <span class="rating-option">1</span>
+          </label>
+
+          <label class="cursor-pointer">
+            <input type="radio" name="rating" value="2" class="peer sr-only" />
+            <span class="rating-option">2</span>
+          </label>
+
+          <label class="cursor-pointer">
+            <input type="radio" name="rating" value="3" class="peer sr-only" />
+            <span class="rating-option">3</span>
+          </label>
+
+          <label class="cursor-pointer">
+            <input type="radio" name="rating" value="4" class="peer sr-only" />
+            <span class="rating-option">4</span>
+          </label>
+
+          <label class="cursor-pointer">
+            <input type="radio" name="rating" value="5" class="peer sr-only" />
+            <span class="rating-option">5</span>
+          </label>
+        </fieldset>
+
+        <button type="submit" class="submit-button">SUBMIT</button>
+      </form>
+
+      <section
+        id="thank-you-state"
+        class="rating-card hidden text-center"
+        aria-labelledby="thank-you-title"
+        hidden
+      >
+        <img
+          src="./images/illustration-thank-you.svg"
+          alt="Thank you illustration"
+          class="mx-auto mt-2"
+        />
+        <p
+          class="mx-auto mt-6 inline-block rounded-full bg-grey-700 px-4 py-1 text-sm text-orange-500"
+        >
+          You selected <span id="selected-rating">-</span> out of 5
+        </p>
+        <h2 id="thank-you-title" class="mt-6 text-2xl font-bold">Thank you!</h2>
+        <p class="mt-3 text-[15px] leading-[1.5] text-grey-500">
+          We appreciate you taking the time to give a rating. If you ever need
+          more support, don't hesitate to get in touch!
+        </p>
+      </section>
+    </main>
+    <footer class="bg-grey-950 px-4 pb-4 text-center text-xs text-grey-500">
+      Reto de
+      <a
+        href="https://www.frontendmentor.io"
+        class="underline hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+        >Frontend Mentor</a
+      >
+      realizado por programmingproof
+    </footer>
+    <script src="./src/comportamiento.js"></script>
+  </body>
 </html>
