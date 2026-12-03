@@ -1,0 +1,17 @@
+{
+  "name": "bootstrap-tailwind-template",
+  "version": "1.0.0",
+  "description": "Plantilla Bootstrap + Tailwind CSS 4",
+  "scripts": {
+    "build:css": "npx @tailwindcss/cli -i ./input.css -o ./output.css",
+    "watch:css": "npx @tailwindcss/cli -i ./input.css -o ./output.css --watch",
+    "build": "bash ./build.sh"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.3"
+  },
+  "devDependencies": {
+    "tailwindcss": "^4.0.0",
+    "@tailwindcss/cli": "^4.0.0"
+  }
+}
