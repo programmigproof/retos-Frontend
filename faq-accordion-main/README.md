@@ -54,10 +54,10 @@ We've included two files to help you if you're using AI coding assistants (like 
 
 ## Building your project
 
-`npm run build` runs `build-css.js`, which executes the Tailwind CLI command
-`npx tailwindcss -o build.css --minify` and writes minified CSS to the project
-root. `npm run dev` keeps the existing development output
-`src/output.css` updated while you work.
+`npm run build` runs `build-css.js` and writes minified CSS to `build.css` in
+the project root. When `src/input.css` exists, the script passes it to Tailwind
+so custom colors and fonts are included. `npm run dev` watches the same input
+and updates `build.css` while you work.
 
 Feel free to use any workflow that you feel comfortable with. Below is a suggested process, but do not feel like you need to follow these steps:
 
