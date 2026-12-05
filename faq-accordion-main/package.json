@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "build": "node ./build-css.js",
-    "dev": "tailwindcss -i ./src/input.css -o ./src/output.css --watch",
+    "dev": "npx tailwindcss -i ./src/input.css -o build.css --watch",
     "sync:retos": "powershell -NoProfile -ExecutionPolicy Bypass -File ./auto-subir-a-retos.ps1 -Once",
     "watch:retos": "powershell -NoProfile -ExecutionPolicy Bypass -File ./auto-subir-a-retos.ps1"
   },
