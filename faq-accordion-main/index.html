@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+          href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;600;700&display=swap"
+          rel="stylesheet"
+  >
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="src/output.css">
+
+  <title>Frontend Mentor | FAQ accordion</title>
+</head>
+
+<body class="m-0 flex min-h-screen flex-col bg-purple-100 font-wsans text-base">
+<img
+        class="block h-64 w-full object-cover md:h-80"
+        src="assets/images/background-pattern-mobile.svg"
+        alt=""
+>
+
+<main class="relative z-20 -mt-40 flex-1">
+  <article class="mx-10 rounded-2xl bg-white px-4 py-5 shadow-lg md:mx-auto md:max-w-xl">
+    <header class="my-5 flex items-center gap-4">
+      <img class="h-6 w-6" src="assets/images/icon-star.svg" alt="">
+      <h1 class="text-4xl font-bold">FAQs</h1>
+    </header>
+
+    <section class="my-6 space-y-6 mx-6 md:mx-0">
+      <details class="group border-b border-purple-100 pb-5">
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold">
+          <span>What is Frontend Mentor, and how will it help me?</span>
+          <span class="shrink-0">
+              <img
+                      class="block group-open:hidden"
+                      src="assets/images/icon-plus.svg"
+                      alt="Mostrar respuesta"
+              >
+              <img
+                      class="hidden group-open:block"
+                      src="assets/images/icon-minus.svg"
+                      alt="Ocultar respuesta"
+              >
+            </span>
+        </summary>
+        <p class="mt-4 text-purple-700">
+          Frontend Mentor offers realistic coding challenges to help developers improve their
+          frontend coding skills with projects in HTML, CSS, and JavaScript. It's suitable for
+          all levels and ideal for portfolio building.
+        </p>
+      </details>
+
+      <details class="group border-b border-purple-100 pb-5">
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold">
+          <span>Is Frontend Mentor free?</span>
+          <span class="shrink-0">
+              <img
+                      class="block group-open:hidden"
+                      src="assets/images/icon-plus.svg"
+                      alt="Mostrar respuesta"
+              >
+              <img
+                      class="hidden group-open:block"
+                      src="assets/images/icon-minus.svg"
+                      alt="Ocultar respuesta"
+              >
+            </span>
+        </summary>
+        <p class="mt-4 text-purple-700">
+          Yes, Frontend Mentor offers both free and premium coding challenges, with the free
+          option providing access to a range of projects suitable for all skill levels.
+        </p>
+      </details>
+
+      <details class="group border-b border-purple-100 pb-5">
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold">
+          <span>Can I use Frontend Mentor projects in my portfolio?</span>
+          <span class="shrink-0">
+              <img
+                      class="block group-open:hidden"
+                      src="assets/images/icon-plus.svg"
+                      alt="Mostrar respuesta"
+              >
+              <img
+                      class="hidden group-open:block"
+                      src="assets/images/icon-minus.svg"
+                      alt="Ocultar respuesta"
+              >
+            </span>
+        </summary>
+        <p class="mt-4 text-purple-700">
+          Yes, you can use projects completed on Frontend Mentor in your portfolio. It's an
+          excellent way to showcase your skills to potential employers!
+        </p>
+      </details>
+
+      <details class="group">
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold">
+          <span>How can I get help if I'm stuck on a Frontend Mentor challenge?</span>
+          <span class="shrink-0">
+              <img
+                      class="block group-open:hidden"
+                      src="assets/images/icon-plus.svg"
+                      alt="Mostrar respuesta"
+              >
+              <img
+                      class="hidden group-open:block"
+                      src="assets/images/icon-minus.svg"
+                      alt="Ocultar respuesta"
+              >
+            </span>
+        </summary>
+        <p class="mt-4 text-purple-700">
+          The best place to get help is inside Frontend Mentor's Discord community. There's a
+          help channel where you can ask questions and seek support from other members.
+        </p>
+      </details>
+    </section>
+  </article>
+</main>
+
+<footer class="mt-8 bg-zinc-950 px-4 py-4 text-center text-xs text-zinc-400">
+  Realizado por
+  <a
+          href="https://github.com/programmigproof"
+          class="inline-flex items-center rounded-full border border-white/15 bg-white/5 px-3 py-1 font-semibold text-white underline decoration-white/40 underline-offset-4 transition-colors hover:bg-white/10 hover:decoration-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+  >
+    programmingproof (mike rh)
+  </a>
+</footer>
+</body>
+</html>
