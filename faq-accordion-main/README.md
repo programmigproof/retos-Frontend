@@ -54,6 +54,16 @@ We've included two files to help you if you're using AI coding assistants (like 
 
 ## Building your project
 
+This project uses Tailwind CSS 4. To compile its styles into the minified
+`build.css` file linked by `index.html`, run:
+
+```bash
+npm run build
+```
+
+During development, run `npm run dev` to keep `build.css` updated as you edit
+the HTML and CSS files.
+
 Feel free to use any workflow that you feel comfortable with. Below is a suggested process, but do not feel like you need to follow these steps:
 
 1. Initialize your project as a public repository on [GitHub](https://github.com/). Creating a repo will make it easier to share your code with the community if you need help. If you're not sure how to do this, [have a read-through of this Try Git resource](https://try.github.io/).
