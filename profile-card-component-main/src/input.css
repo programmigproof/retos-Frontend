@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+.profile-background {
+   min-height: 100vh;
+   background-color: hsl(185 75% 39%);
+   background-image:
+           url("/images/bg-pattern-top.svg"),
+           url("/images/bg-pattern-bottom.svg");
+   background-repeat: no-repeat;
+   background-position: right 50vw bottom 50vh, left 50vw top 50vh;
+}
+
+@media (max-width: 640px) {
+   .profile-background {
+      background-position: right 45vw bottom 45vh, left 45vw top 45vh;
+   }
+}
+
+@theme {
+   --color-blue-600: hsl(185 75% 39%);
+   --color-navy-950: hsl(229 23% 23%);
+   --color-gray-500: hsl(227 10% 46%);
+   --color-gray-100: hsl(225 10% 92%);
+
+   --text-base: 18px;
+   --font-kumbh: "Kumbh", sans-serif;
+}
